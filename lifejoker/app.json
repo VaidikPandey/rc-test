@@ -1,0 +1,21 @@
+{
+    "id": "6a772dec-bc8d-4a38-a375-a6e309b4a98c",
+    "version": "0.0.1",
+    "requiredApiVersion": "^1.44.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "Life Joker",
+        "homepage": "https://example.com",
+        "support": "info@example.com"
+    },
+    "name": "LifeJoker",
+    "nameSlug": "lifejoker",
+    "classFile": "LifeJokerApp.ts",
+    "description": "A bot that jokes about life using a live API.",
+    "permissions": [
+        {
+            "name": "networking"
+        }
+    ],
+    "implements": []
+}
